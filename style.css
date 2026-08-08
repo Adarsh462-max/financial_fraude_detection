@@ -1,0 +1,316 @@
+
+/* =========================================================
+   FINANCIAL FRAUD DETECTION — ADVANCED UI
+   ========================================================= */
+
+.stApp {
+    background: #f4f7fb;
+    color: #12263f;
+}
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #eef3f9;
+    border-right: 1px solid #d9e2ec;
+}
+
+/* Hero */
+.hero {
+    min-height: 185px;
+    padding: 30px 34px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #08264a 0%, #104d82 55%, #1769aa 100%);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 18px 45px rgba(8, 38, 74, 0.20);
+    margin-bottom: 28px;
+}
+
+.hero-left {
+    max-width: 850px;
+}
+
+.eyebrow {
+    color: #8dd7ff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 8px;
+}
+
+.hero-title {
+    font-size: 40px;
+    line-height: 1.1;
+    font-weight: 850;
+    margin: 0;
+}
+
+.hero-subtitle {
+    color: #d4e5f5;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.model-badge {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 8px 15px;
+    border-radius: 999px;
+    color: #dff4ff;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.20);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 12px 17px;
+    border-radius: 14px;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    background: #42e695;
+    border-radius: 50%;
+    box-shadow: 0 0 14px rgba(66,230,149,0.8);
+}
+
+.status-label {
+    font-size: 9px;
+    color: #a9c4dc;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.status-value {
+    font-size: 13px;
+    color: #ffffff;
+    font-weight: 800;
+}
+
+/* Section */
+.section-title {
+    color: #0b2d50;
+    font-size: 22px;
+    font-weight: 850;
+    margin-top: 22px;
+    margin-bottom: 14px;
+}
+
+/* KPI cards */
+.kpi-card,
+.result-kpi {
+    background: #ffffff;
+    border: 1px solid #e2e9f1;
+    border-radius: 17px;
+    padding: 18px;
+    text-align: center;
+    min-height: 80px;
+    box-shadow: 0 7px 22px rgba(18, 50, 80, 0.06);
+}
+
+.kpi-value {
+    color: #0b2d50;
+    font-size: 22px;
+    font-weight: 850;
+}
+
+.kpi-label {
+    color: #718096;
+    font-size: 12px;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.result-kpi-value {
+    color: #0b2d50;
+    font-size: 22px;
+    font-weight: 850;
+}
+
+.result-kpi-label {
+    color: #718096;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* Inputs */
+div[data-baseweb="input"] > div,
+div[data-baseweb="select"] > div {
+    border-radius: 10px !important;
+    border-color: #d9e2ec !important;
+    background: #ffffff !important;
+}
+
+/* Analyze button */
+.stButton > button {
+    min-height: 54px;
+    border-radius: 13px;
+    border: 0;
+    background: linear-gradient(135deg, #0878c9, #124f91);
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+    box-shadow: 0 9px 25px rgba(18,79,145,0.25);
+    transition: all 0.18s ease;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(18,79,145,0.32);
+    color: white;
+}
+
+/* Result cards */
+.result-card {
+    border-radius: 20px;
+    padding: 28px;
+    text-align: center;
+    border: 2px solid;
+}
+
+.fraud-result {
+    background: linear-gradient(135deg, #fff4f4, #fffafa);
+    border-color: #ef4444;
+}
+
+.safe-result {
+    background: linear-gradient(135deg, #effcf5, #f9fffb);
+    border-color: #22c55e;
+}
+
+.result-icon {
+    font-size: 38px;
+}
+
+.result-title {
+    font-size: 27px;
+    font-weight: 900;
+    margin-top: 5px;
+}
+
+.fraud-result .result-title {
+    color: #b42318;
+}
+
+.safe-result .result-title {
+    color: #087443;
+}
+
+.result-subtitle {
+    color: #667085;
+    font-size: 14px;
+    margin: 7px auto 16px;
+}
+
+.risk-pill {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 850;
+}
+
+.risk-high {
+    color: #b42318;
+    background: #fee2e2;
+}
+
+.risk-medium {
+    color: #9a6700;
+    background: #fff3c4;
+}
+
+.risk-low {
+    color: #087443;
+    background: #dcfce7;
+}
+
+/* Indicators */
+.indicator {
+    padding: 14px;
+    border-radius: 13px;
+    border: 1px solid;
+    font-size: 13px;
+    font-weight: 700;
+    background: white;
+}
+
+.indicator.warning {
+    color: #9a3412;
+    border-color: #fed7aa;
+    background: #fff7ed;
+}
+
+.indicator.safe {
+    color: #087443;
+    border-color: #bbf7d0;
+    background: #f0fdf4;
+}
+
+.indicator.info {
+    color: #175985;
+    border-color: #bfdbfe;
+    background: #eff6ff;
+}
+
+/* Progress */
+div[data-testid="stProgress"] > div > div {
+    border-radius: 999px;
+}
+
+/* Dataframe */
+div[data-testid="stDataFrame"] {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #e2e9f1;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #8a98a8;
+    font-size: 12px;
+    padding-top: 28px;
+    margin-top: 40px;
+    border-top: 1px solid #dde5ee;
+}
+
+/* Hide Streamlit default footer/menu */
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero {
+        display: block;
+    }
+
+    .hero-right {
+        margin-top: 20px;
+        width: fit-content;
+    }
+
+    .hero-title {
+        font-size: 30px;
+    }
+}
